@@ -277,8 +277,8 @@ importers:
         specifier: 16.5.1
         version: 16.5.1(@typescript-eslint/parser@8.71.1(eslint@10.16.0(jiti@2.7.0))(typescript@7.0.2))(eslint@10.16.0(jiti@2.7.0))(typescript@7.0.2)
       msw:
-        specifier: 3.0.9
-        version: 3.0.9(@types/node@26.6.11)(typescript@7.0.2)
+        specifier: 3.0.10
+        version: 3.0.10(@types/node@26.6.11)(typescript@7.0.2)
       postcss:
         specifier: 8.5.34
         version: 8.5.34
@@ -2186,8 +2186,8 @@ packages:
   msgpackr@1.11.8:
     resolution: {integrity: sha512-bC4UGzHhVvgDNS7kn9tV8fAucIYUBuGojcaLiz7v+P63Lmtm0Xeji8B/8tYKddALXxJLpwIeBmUN3u64C4YkRA==}
 
-  msw@3.0.9:
-    resolution: {integrity: sha512-QX4w5L7axiFhrFrGme5jVWTNpOI43lruNG4sdw2skd1+xNR3hssb7rECEGkaPQtaxekZ322iNkMgASw+DUKHfQ==}
+  msw@3.0.10:
+    resolution: {integrity: sha512-g9n4FWOLqISC49sEYkqbeTEB+q8DTk4f7FPTyxryuyIgKtR3vDz/ZyEidB+MD8915LTxgsnbbQAXIajkN2iB3A==}
     engines: {node: '>=22.12.0'}
     hasBin: true
     peerDependencies:
@@ -4683,7 +4683,7 @@ snapshots:
     optionalDependencies:
       msgpackr-extract: 3.0.3
 
-  msw@3.0.9(@types/node@26.6.11)(typescript@7.0.2):
+  msw@3.0.10(@types/node@26.6.11)(typescript@7.0.2):
     dependencies:
       '@inquirer/confirm': 6.4.1(@types/node@26.6.11)
       '@msw/url': 0.1.3
