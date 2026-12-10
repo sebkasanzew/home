@@ -11,7 +11,7 @@
   },
   "dependencies": {
     "@ai-sdk/anthropic": "4.0.119",
-    "@ai-sdk/openai": "4.0.132",
+    "@ai-sdk/openai": "4.0.133",
     "@radix-ui/react-slot": "1.5.3",
     "@uploadthing/react": "7.3.3",
     "ai": "7.1.3",
