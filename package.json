@@ -10,7 +10,7 @@
     "test": "pnpm exec playwright test"
   },
   "dependencies": {
-    "@ai-sdk/anthropic": "4.0.125",
+    "@ai-sdk/anthropic": "4.0.126",
     "@ai-sdk/openai": "4.0.141",
     "@radix-ui/react-slot": "1.5.4",
     "@uploadthing/react": "7.3.3",
